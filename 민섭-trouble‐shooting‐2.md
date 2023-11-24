@@ -1,6 +1,5 @@
 # JEST 쉽지 않네요...
-
-```
+`
 import { useState } from "react";
 import * as Styled from "./HeartClick.styles";
 import HeartSVGComponent from "./HeartIcon";
@@ -38,5 +37,4 @@ const HeartClick = ({ likes, likes_clicked }: HeartClickProps) => {
   );
 };
 
-export default HeartClick;
-```
+export default HeartClick;`
